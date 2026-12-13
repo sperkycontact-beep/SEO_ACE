@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEO SEO report november</title>
+<style>
+:root{--teal:#03797e;--gold:#a67c2a;--good:#2f9e66;--warn:#b8892c;--risk:#c9423b;
+--paper:#f8f4f7;--paper2:#fff;--ink:#131b1a;--ink2:#3b4a48;--dim:#667574;--line:#e2dae0;--track:#ece6ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--teal:#05bcc4;--gold:#d8b878;--good:#3fbf7f;--warn:#d8b878;--risk:#e0554e;
+--paper:#0e1413;--paper2:#131b1a;--ink:#e8f0ef;--ink2:#b9c9c7;--dim:#829896;--line:#22302e;--track:#1b2523}}
+:root[data-theme="dark"]{--teal:#05bcc4;--gold:#d8b878;--good:#3fbf7f;--warn:#d8b878;--risk:#e0554e;
+--paper:#0e1413;--paper2:#131b1a;--ink:#e8f0ef;--ink2:#b9c9c7;--dim:#829896;--line:#22302e;--track:#1b2523}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14.5px/1.5 Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px 40px}
+.top{display:flex;justify-content:flex-end;padding-top:12px}
+.pill{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper2)}
+.pill button{border:0;background:none;color:var(--dim);font:inherit;font-size:11px;padding:4px 11px;border-radius:999px;cursor:pointer}
+.pill button.on{color:var(--teal);background:var(--track)}
+header{padding:18px 0 10px}
+.eye{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(24px,4vw,34px);margin:6px 0 4px;letter-spacing:-.02em}
+.meta{font-size:12px;color:var(--dim)}
+.alert{border:1px solid var(--risk);border-left:4px solid var(--risk);background:color-mix(in srgb,var(--risk) 8%,var(--paper2));border-radius:8px;padding:12px 14px;margin:14px 0}
+.alert b{color:var(--risk)}
+section{border-top:1px solid var(--line);padding:16px 0 6px}
+h2{font-size:17px;margin:0 0 10px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;user-select:none}
+h2 .n{color:var(--teal);margin-right:6px}
+h2 .t{font-size:11px;color:var(--dim);font-weight:400}
+section.closed .body{display:none}
+ul{margin:0;padding-left:0;list-style:none}
+li{margin:6px 0;display:flex;gap:10px}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;margin-top:6px}
+.g{background:var(--good)}.y{background:var(--warn)}.r{background:var(--risk)}.na{background:var(--track);border:1px solid var(--dim)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper2)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:13px}
+th{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:8px 10px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--track)}
+td.num{text-align:right}
+.un{color:var(--dim);font-style:italic}
+.me td:first-child{font-weight:650;color:var(--teal)}
+.bar{display:inline-block;height:7px;border-radius:9px;background:var(--teal);vertical-align:middle;margin-right:8px}
+.me .bar{background:var(--gold)}
+.plan li{background:var(--paper2);border:1px solid var(--line);border-radius:8px;padding:9px 12px;justify-content:space-between;align-items:center}
+.pri{font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;white-space:nowrap;font-weight:650}
+.hi{color:var(--risk);background:color-mix(in srgb,var(--risk) 14%,transparent)}
+.me2{color:var(--warn);background:color-mix(in srgb,var(--warn) 18%,transparent)}
+.small{font-size:12px;color:var(--dim)}
+footer{border-top:1px solid var(--line);margin-top:16px;padding-top:10px;font-size:11px;color:var(--dim);text-align:center}
+@media print{.top{display:none}section.closed .body{display:block}body{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><div class="pill" role="group" aria-label="Téma"><button data-t="auto" class="on">Auto</button><button data-t="light">Light</button><button data-t="dark">Dark</button></div></div>
+<header>
+<div class="eye">Šperky Aura · CEO SEO report</div>
+<h1>November 2026</h1>
+<div class="meta">sperky-eshop.sk · Obdobie: 1.–30. 11. 2026 · Vygenerované 13. 12. 2026</div>
+</header>
+
+<div class="alert"><b>Tento mesiac sa report nedá plnohodnotne zostaviť.</b> Účet Ahrefs bol prepnutý na bezplatný plán (Free), preto sú dáta o návštevnosti, pozíciách, Search Console a konkurencii zablokované. GA4, Merchant Center a interné tržby nie sú pripojené. Jediný dostupný údaj je autorita domény (Domain Rating). <b>Rozhodnutie pre CEO:</b> obnoviť platený plán Ahrefs (min. Lite) a pripojiť GA4, inak decembrový report bude rovnako prázdny.</div>
+
+<section><h2><span><span class="n">01</span>Zhrnutie</span><span class="t">3 body</span></h2><div class="body">
+<ul>
+<li><span class="dot r"></span><span>Rast, tržby a podiel na trhu za november <b>nevieme zmerať</b> — dátové zdroje sú odpojené (Ahrefs Free plán, GA4 nepripojené).</span></li>
+<li><span class="dot y"></span><span>Autorita domény je stabilná: <b>DR 37</b> (júl 2026: 38). Sme na úrovni Sofia.sk (36), za lídrom Izlato.sk (45).</span></li>
+<li><span class="dot r"></span><span>Bez obnovy dát nevieme overiť, či kroky z júlového plánu (brand, zlaté šperky, reakcia na Sofiu) zabrali — v sezóne Vianoc je to slepé miesto.</span></li>
+</ul></div></section>
+
+<section><h2><span><span class="n">02</span>Kľúčové KPI</span><span class="t">november vs. október / vs. nov. 2025</span></h2><div class="body">
+<div class="tw"><table>
+<thead><tr><th>KPI</th><th>Aktuálne</th><th>M/M</th><th>R/R</th><th>Stav</th></tr></thead>
+<tbody>
+<tr><td>Organická tržba</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block" title="nedostupné"></span></td></tr>
+<tr><td>Organické návštevy</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Transakcie</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Konverzný pomer</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Priemerná pozícia</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Viditeľnosť (Ahrefs)</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Kľúčové slová v Top 3</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Kľúčové slová v Top 10</td><td class="un" colspan="3">Dáta nedostupné tento mesiac</td><td><span class="dot na" style="display:inline-block"></span></td></tr>
+<tr><td>Autorita domény (DR)</td><td class="num">37</td><td class="un">n/a</td><td class="un">n/a</td><td><span class="dot y" style="display:inline-block" title="stabilné"></span> −1 vs. júl</td></tr>
+</tbody></table></div>
+<p class="small">🟢 zlepšenie · 🟡 stabilné · 🔴 pokles · ⚪ nedostupné. DR = Ahrefs Domain Rating, stav k 13. 12. 2026; mesačná história nie je v bezplatnom pláne dostupná.</p>
+</div></section>
+
+<section><h2><span><span class="n">03</span>Konkurencia</span><span class="t">klik na stĺpec = zoradiť</span></h2><div class="body">
+<div class="tw"><table id="comp">
+<thead><tr><th data-k="0">Doména</th><th data-k="1" style="cursor:pointer">Autorita (DR) ↕</th><th>Odh. návštevnosť</th><th>Podiel hlasu</th><th>Pohyb m/m</th></tr></thead>
+<tbody>
+<tr><td>izlato.sk</td><td data-v="45"><span class="bar" style="width:90px"></span>45</td><td class="un">nedostupné</td><td class="un">nedostupné</td><td class="un">nedostupné</td></tr>
+<tr class="me"><td>sperky-eshop.sk (my)</td><td data-v="37"><span class="bar" style="width:74px"></span>37</td><td class="un">nedostupné</td><td class="un">nedostupné</td><td>DR −1 vs. júl</td></tr>
+<tr><td>sofia.sk</td><td data-v="36"><span class="bar" style="width:72px"></span>36</td><td class="un">nedostupné</td><td class="un">nedostupné</td><td class="un">nedostupné</td></tr>
+<tr><td>isperky.sk</td><td data-v="29"><span class="bar" style="width:58px"></span>29</td><td class="un">nedostupné</td><td class="un">nedostupné</td><td class="un">nedostupné</td></tr>
+<tr><td>olivie.sk</td><td data-v="26"><span class="bar" style="width:52px"></span>26</td><td class="un">nedostupné</td><td class="un">nedostupné</td><td class="un">nedostupné</td></tr>
+</tbody></table></div>
+<p><b>Či získavame alebo strácame podiel na trhu, tento mesiac nevieme potvrdiť.</b> V júli sme strácali (podiel hlasu 3,8 %, −2,2 p.b.), keďže Sofia.sk vyskočila na 15,2 %. Autorita domény ostáva na úrovni Sofie, takže ich náskok nevyplýva zo silnejšej domény.</p>
+</div></section>
+
+<section><h2><span><span class="n">04</span>Trend návštevnosti a viditeľnosti</span></h2><div class="body">
+<p>Dáta nedostupné tento mesiac — ani za posledný mesiac, ani za 6 mesiacov. Naposledy namerané (júl 2026): Google kliky −21,5 % m/m a −48,6 % r/r, hlavne kvôli poklesu brandového vyhľadávania. Je november, teda začiatok vianočnej sezóny, a bez týchto dát nevieme oddeliť sezónny efekt od výsledku SEO práce.</p>
+</div></section>
+
+<section><h2><span><span class="n">05</span>Víťazi a porazení</span></h2><div class="body">
+<p>Dáta nedostupné tento mesiac. Kategórie z júla, ktoré treba overiť po obnove dát: <b>víťazi</b> — piercing, šperky z chirurgickej ocele; <b>riziko</b> — brandové výrazy, zlaté šperky, svadobné obrúčky.</p>
+</div></section>
+
+<section><h2><span><span class="n">06</span>Dokončená SEO práca</span></h2><div class="body">
+<p>Dáta nedostupné tento mesiac — žiadny zdroj úloh (napr. task tracker) nie je k reportu pripojený.</p>
+</div></section>
+
+<section><h2><span><span class="n">07</span>Akčný plán na december</span><span class="t">akcia → obchodný výsledok → priorita</span></h2><div class="body">
+<ul class="plan">
+<li><span><b>Obnoviť platený plán Ahrefs (min. Lite)</b> → obnoviť meranie návštevnosti, pozícií a konkurencie</span><span class="pri hi">Vysoká</span></li>
+<li><span><b>Pripojiť GA4 + interné tržby</b> → konečne merať, koľko peňazí SEO prináša</span><span class="pri hi">Vysoká</span></li>
+<li><span><b>Doplniť chýbajúce mesiace (aug–nov) do decembrového reportu</b> → vidieť dopad Vianoc a júlových krokov</span><span class="pri hi">Vysoká</span></li>
+<li><span><b>Pokračovať v júlových prioritách (brand, zlaté šperky, reakcia na Sofiu)</b> → zastaviť stratu podielu na trhu</span><span class="pri me2">Stredná</span></li>
+<li><span><b>Pripojiť zoznam dokončených SEO úloh</b> → ukázať, čo tím reálne odviedol</span><span class="pri me2">Stredná</span></li>
+</ul></div></section>
+
+<footer>Zdroj: Ahrefs (bezplatný Domain Rating, 13. 12. 2026) · porovnanie s reportom za júl 2026 · ostatné metriky nedostupné (plán Ahrefs Free, GA4 / Merchant Center / tržby nepripojené)</footer>
+</div>
+<script>
+(function(){
+ var r=document.documentElement,bs=document.querySelectorAll('.pill button');
+ function set(t){try{localStorage.setItem('ceo-theme',t)}catch(e){} if(t==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',t);
+  bs.forEach(function(b){b.classList.toggle('on',b.dataset.t===t)})}
+ var s='auto';try{s=localStorage.getItem('ceo-theme')||'auto'}catch(e){} set(s);
+ bs.forEach(function(b){b.onclick=function(){set(b.dataset.t)}});
+ document.querySelectorAll('section h2').forEach(function(h){h.onclick=function(){h.parentNode.classList.toggle('closed')}});
+ var th=document.querySelector('#comp th[data-k="1"]'),asc=false;
+ th.onclick=function(){var tb=document.querySelector('#comp tbody'),rows=[].slice.call(tb.rows);asc=!asc;
+  rows.sort(function(a,b){var x=+a.cells[1].dataset.v,y=+b.cells[1].dataset.v;return asc?x-y:y-x});rows.forEach(function(x){tb.appendChild(x)})};
+})();
+</script>
+</body>
+</html>
