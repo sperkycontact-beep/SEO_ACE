@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="sk" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CEO SEO report – december 2026</title>
+<style>
+:root{--teal:#04858b;--gold:#a87f2d;--slate:#7b8797;--good:#1f8a52;--warn:#c9971c;--risk:#c63f39;--paper:#f6f5f3;--card:#fff;--ink:#141c1b;--ink2:#43514f;--dim:#6a7876;--line:#dfe1de;--track:#e9ebe8}
+:root[data-theme="dark"]{--teal:#2cc3ca;--gold:#d8b878;--slate:#98a2b3;--good:#4cc98a;--warn:#e0b44c;--risk:#f0736c;--paper:#0e1413;--card:#151e1d;--ink:#e8f0ef;--ink2:#b9c9c7;--dim:#8da19f;--line:#273533;--track:#22302e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 32px}
+header{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+h1{font-size:24px;line-height:1.2;margin:0 0 4px;letter-spacing:-.01em}
+.per{color:var(--dim);font-size:12.5px}
+button{font:inherit;font-size:12.5px;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:5px 11px;cursor:pointer}
+button[aria-pressed="true"]{border-color:var(--teal);color:var(--teal);font-weight:600}
+button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.tools,.seg{display:flex;gap:6px;flex-wrap:wrap}
+section{margin-top:18px}
+h2{font-size:15.5px;margin:0 0 7px}
+h3{font-size:13.5px;margin:0 0 3px}
+p{margin:0 0 6px;color:var(--ink2)}
+.sum{list-style:none;margin:0;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+.sum li{display:flex;gap:9px;padding:3px 0}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:5px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{font-size:12px;color:var(--dim);font-weight:600}
+tr:last-child td{border-bottom:0}
+.n{text-align:right;white-space:nowrap}
+th.old,td.old{background:color-mix(in srgb,var(--track) 45%,transparent);color:var(--ink2)}
+.na{color:var(--dim)}
+.g{color:var(--good)}.r{color:var(--risk)}
+.me td:first-child,.me .lbl{font-weight:700;color:var(--teal)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.two>*{min-width:0}.cmp{grid-template-columns:5fr 6fr}#comp td{white-space:nowrap}.lbl{white-space:nowrap}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.bar{display:grid;grid-template-columns:112px 1fr 112px;gap:10px;align-items:center;font-size:13px;padding:2px 0}
+.track{height:9px;background:var(--track);border-radius:3px}
+.fill{height:100%;border-radius:3px;background:var(--slate);transition:width .35s}
+.me .fill{background:var(--teal)}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:7px}
+.hd h2{margin:0}
+.take{margin-top:7px;color:var(--ink)}
+.chart{position:relative}
+svg{display:block;width:100%;height:auto}
+svg text{fill:var(--dim);font-size:11px;font-family:inherit}
+#tip{position:absolute;top:4px;display:none;pointer-events:none;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;white-space:nowrap}
+.sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.off{opacity:.45}
+.pri{font-weight:600;white-space:nowrap}
+footer{margin-top:14px;font-size:11.5px;color:var(--dim)}
+@media screen and (max-width:680px){.two,.cmp{grid-template-columns:1fr}.bar{grid-template-columns:104px 1fr 96px}th,td{padding:5px 8px}}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+@page{size:A4;margin:8mm}
+@media print{
+ :root,:root[data-theme="dark"]{--teal:#04858b;--gold:#a87f2d;--slate:#7b8797;--good:#1f8a52;--warn:#c9971c;--risk:#c63f39;--paper:#fff;--card:#fff;--ink:#111;--ink2:#333;--dim:#555;--line:#d5d8d4;--track:#e9ebe8}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{font-size:10.3px;line-height:1.32}.wrap{padding:0;max-width:none}.tools,#seg{display:none}#leg button{border:0;padding:0 4px;font-size:9.5px;color:#333}
+ h1{font-size:17px}h2{font-size:12px;margin-bottom:3px}h3{font-size:10.5px}.per,footer,th{font-size:9px}
+ section{margin-top:8px;break-inside:avoid}table,.bar{font-size:10px}th,td{padding:2.2px 7px}p{margin-bottom:3px}
+ .sum,.box{padding:5px 9px}.sum li{padding:1px 0}.two{grid-template-columns:1fr 1fr;gap:9px}footer{margin-top:6px}.chart svg{height:105px}
+}
+</style>
+</head>
+<body><div class="wrap">
+<header>
+ <div><h1>SEO v decembri: rast ani tržby nevieme zmerať</h1>
+ <div class="per">sperky-eshop.sk · CEO SEO report · 22. 12. 2026 · posledné úplné meranie: 28. 9. 2026</div></div>
+ <div class="tools"><button id="theme">Tmavý režim</button><button id="print">Tlačiť / PDF</button></div>
+</header>
+
+<section><h2>1. Zhrnutie</h2>
+<ul class="sum">
+<li><span>🔴</span><span><b>Vianočná sezóna beží bez merania.</b> Účet Ahrefs je na bezplatnom pláne, takže návštevnosť, pozície ani podiel na trhu nemáme. Tržby zo SEO nie sú pripojené vôbec.</span></li>
+<li><span>🟡</span><span><b>Autorita webu drží, konkurencii klesla.</b> My 37 bodov (bez zmeny za mesiac), Izlato 50 → 44, Sofia 39 → 36. Vplyv na predaj z toho odvodiť nevieme.</span></li>
+<li><span>🔴</span><span><b>Naposledy sme strácali.</b> V septembri boli kliky z Google −22 % medzimesačne a −47 % medziročne. Či sa to zlepšilo, nevieme.</span></li>
+</ul></section>
+
+<section><h2>2. Kľúčové ukazovatele</h2>
+<div class="tw"><table>
+<thead><tr><th>Ukazovateľ</th><th>Aktuálne</th><th class="n">M/M</th><th class="n">R/R</th><th>Stav</th><th class="n old">September 2026 (M/M)</th></tr></thead>
+<tbody id="kpi"></tbody></table></div></section>
+
+<section><div class="hd"><h2>3. Konkurencia</h2><div class="seg" id="seg"><button data-k="dr" aria-pressed="true">Autorita, dnes</button><button data-k="sov" aria-pressed="false">Podiel viditeľnosti, september</button><button data-k="tr" aria-pressed="false">Návštevnosť, september</button></div></div>
+<div class="two cmp"><div class="box"><h3 id="bt"></h3><div id="bars"></div></div>
+<div class="tw"><table><thead><tr><th>Doména</th><th class="n">Autorita (M/M)</th><th class="n old">Podiel, sep.</th><th class="n old">Návštevy, sep.</th></tr></thead><tbody id="comp"></tbody></table></div></div>
+<p class="take">Či podiel na trhu získavame alebo strácame, tento mesiac nevieme, pretože chýbajú dáta o viditeľnosti. V septembri sme ho strácali (−1,08 p. b.), lebo Sofia získala 25 nových Top 3 pozícií na našich slovách.</p>
+</section>
+
+<section class="two"><div><div class="hd"><h2>4. Trend návštevnosti</h2><div class="seg" id="leg"></div></div>
+<div class="box chart"><svg id="ch" viewBox="0 0 430 165" role="img" aria-label="Odhad mesačnej návštevnosti marec až september 2026, október až december bez merania"></svg><div id="tip"></div></div></div>
+<div><h2>Čo sa zmenilo</h2>
+<p><b>Posledný mesiac:</b> dáta nedostupné tento mesiac.</p>
+<p><b>Posledných 6 mesiacov:</b> meranie končí septembrom. Od marca do septembra klesla naša odhadovaná návštevnosť o 20 % (12&nbsp;286 → 9&nbsp;858), od júna však mierne rástla.</p>
+<p><b>Sezóna alebo práca?</b> Vlani návštevnosť v novembri a decembri stúpla o 15–17 % oproti septembru. Prípadný rast teraz by preto mohol byť len sezónny.</p></div></section>
+
+<section><h2>5. Víťazi a porazení</h2>
+<p>Dáta nedostupné tento mesiac. Nižšie je stav zo septembra, ktorý treba overiť ako prvý.</p>
+<div class="two"><div class="box"><h3 class="g">Rástlo v septembri</h3><p><b>Slová v Top 10:</b> 306 → 354 (+16 %). Viac slov blízko pozícií, ktoré prinášajú najviac návštev.</p><p><b>Oceľové náramky:</b> nové pozície 1–2, zatiaľ malý objem.</p></div>
+<div class="box"><h3 class="r">Klesalo v septembri</h3><p><b>Piercing:</b> −52 klikov, klesol dopyt. Obnoviť stránky.</p><p><b>Zlaté náušnice a retiazky:</b> pozícia 10–11. Riziko pre vysokomaržový segment, posunúť do Top 5.</p></div></div></section>
+
+<section><h2>6. Dokončená SEO práca</h2><p>Dáta nedostupné tento mesiac. Zoznam dokončených úloh nie je k reportu pripojený.</p></section>
+
+<section><h2>7. Plán na január</h2><div class="tw"><table>
+<thead><tr><th>Akcia</th><th>Očakávaný výsledok</th><th>Priorita</th></tr></thead><tbody>
+<tr><td>Obnoviť platený plán Ahrefs (aspoň Lite)</td><td>Opäť vidíme rast, pozície a konkurenciu</td><td class="pri r">Vysoká</td></tr>
+<tr><td>Pripojiť GA4 a tržby</td><td>Prvýkrát vieme, koľko eur SEO zarába</td><td class="pri r">Vysoká</td></tr>
+<tr><td>Spätne vyhodnotiť november a december zo Search Console</td><td>Vieme, či sme Vianoce vyhrali alebo prehrali</td><td class="pri r">Vysoká</td></tr>
+<tr><td>Overiť a posunúť zlaté náušnice a retiazky do Top 5</td><td>Viac návštev vo vysokomaržovom segmente</td><td class="pri">Stredná</td></tr>
+<tr><td>Brániť slová, na ktorých rastie Sofia</td><td>Zastaviť stratu podielu na trhu</td><td class="pri">Stredná</td></tr>
+</tbody></table></div></section>
+
+<footer>Autorita = Ahrefs Domain Rating (0–100), 22. 12. vs. 21. 11. 2026. Meria silu odkazov, nie návštevnosť ani predaj; pokles u konkurentov môže byť aj prepočtom Ahrefs. Septembrové hodnoty sú z reportu z 29. 9. 2026 (30. 8. – 28. 9.; Search Console a Ahrefs, 626 sledovaných slov). Návštevnosť domén je odhad Ahrefs.</footer>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},NA='Dáta nedostupné tento mesiac';
+var f=function(v){return String(v).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')};
+[['Organické tržby',0,'nemerané'],['Organické návštevy (GA4)',0,'nemerané'],['Kliky z Google',0,'1 654 (−22,3 %)','r'],['Transakcie',0,'nemerané'],['Konverzný pomer',0,'nemerané'],['Priemerná pozícia',0,'9,0 (o 1,2 lepšie)','g'],['Viditeľnosť v Ahrefs (podiel)',0,'3,75 % (−1,08 p. b.)','r'],['Slová v Top 3',0,'1 016 (−5,6 %)','r'],['Slová v Top 10',0,'3 215 (−4,8 %)','r'],['Autorita webu (0–100)',1,'nezaznamenané']]
+.forEach(function(k){$('kpi').insertAdjacentHTML('beforeend','<tr><td>'+k[0]+'</td>'+(k[1]?'<td><b>37</b></td><td class="n">0</td><td class="n na">n/a</td><td>🟡 stabilné</td>':'<td class="na" colspan="3">'+NA+'</td><td class="na">–</td>')+'<td class="n old '+(k[3]||'')+'">'+k[2]+'</td></tr>')});
+var D=[{n:'sperky-eshop.sk',me:1,dr:37,p:37,sov:3.75,sd:'−1,08',tr:9858,td:'+3,5 %'},{n:'sofia.sk',dr:36,p:39,sov:15,sd:'+1,44',tr:55010,td:'+9,1 %'},{n:'izlato.sk',dr:44,p:50,sov:11.56,sd:'+0,69',tr:60144,td:'−2,8 %'},{n:'olivie.sk',dr:26,p:25,sov:3,sd:'−0,84',tr:null}];
+function dd(d){var x=d.dr-d.p;return x>0?'+'+x:x<0?'−'+(-x):'0'}
+function sv(d){return d.sov.toFixed(2).replace('.',',')+' %'}
+D.forEach(function(d){$('comp').insertAdjacentHTML('beforeend','<tr'+(d.me?' class="me"':'')+'><td>'+d.n+'</td><td class="n">'+d.dr+' ('+dd(d)+')</td><td class="n old">'+sv(d)+'</td><td class="n old">'+(d.tr?f(d.tr):'n/a')+'</td></tr>')});
+var T={dr:'Autorita webu, 22. 12. 2026 (zmena za mesiac)',sov:'Podiel viditeľnosti, 28. 9. 2026 (M/M, p. b.)',tr:'Odhad návštevnosti, september 2026 (M/M)'};
+function bars(k){$('bt').textContent=T[k];var r=D.filter(function(d){return d[k]!=null}).sort(function(a,b){return b[k]-a[k]}),m=r[0][k];
+$('bars').innerHTML=r.map(function(d){var v=k=='dr'?d.dr+' ('+dd(d)+')':k=='sov'?sv(d)+' ('+d.sd+')':f(d.tr)+' ('+d.td+')';return '<div class="bar'+(d.me?' me':'')+'"><span class="lbl">'+d.n+'</span><div class="track"><div class="fill" style="width:'+d[k]/m*100+'%"></div></div><span class="n">'+v+'</span></div>'}).join('')}
+$('seg').onclick=function(e){var k=e.target.dataset.k;if(!k)return;[].forEach.call(this.children,function(b){b.setAttribute('aria-pressed',b.dataset.k==k)});bars(k)};bars('dr');
+var M=['Mar','Apr','Máj','Jún','Júl','Aug','Sep','Okt','Nov','Dec'],S=[{n:'My',c:'--teal',d:[12286,10443,10298,8646,8805,9524,9858],on:1},{n:'Sofia',c:'--gold',d:[75228,69867,69008,25853,26270,50424,55010],on:1},{n:'Izlato',c:'--slate',d:[109240,87863,84515,65441,62017,61849,60144],on:1}];
+var L=36,R=12,W=430,H=165,B=22,P=10,X=function(i){return L+(W-L-R)*i/9};
+function draw(){var on=S.filter(function(s){return s.on}),mx=Math.max.apply(0,[].concat.apply([],on.map(function(s){return s.d})))
+,st=mx>50000?40000:5000,top=Math.ceil(mx/st)*st,Y=function(v){return H-B-(H-B-P)*v/top},h='';
+for(var g=0;g<=top;g+=st)h+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="var(--line)"/><text x="'+(L-5)+'" y="'+(Y(g)+4)+'" text-anchor="end">'+g/1000+'k</text>';
+h+='<rect x="'+(X(6)+12)+'" y="'+P+'" width="'+(W-R-X(6)-12)+'" height="'+(H-B-P)+'" fill="var(--track)" opacity=".75"/><text x="'+(X(8)+4)+'" y="'+(H-B+P)/2+'" text-anchor="middle">bez merania</text>';
+M.forEach(function(m,i){h+='<text x="'+X(i)+'" y="'+(H-6)+'" text-anchor="middle">'+m+'</text>'});
+on.forEach(function(s){h+='<polyline fill="none" stroke="var('+s.c+')" stroke-width="2.2" points="'+s.d.map(function(v,i){return X(i)+','+Y(v)}).join(' ')+'"/>';s.d.forEach(function(v,i){h+='<circle r="2.6" fill="var('+s.c+')" cx="'+X(i)+'" cy="'+Y(v)+'"/>'})});$('ch').innerHTML=h}
+S.forEach(function(s){var b=document.createElement('button');b.innerHTML='<span class="sw" style="background:var('+s.c+')"></span>'+s.n;b.setAttribute('aria-pressed',true);b.onclick=function(){if(s.on&&S.filter(function(o){return o.on}).length<2)return;s.on=!s.on;b.setAttribute('aria-pressed',!!s.on);b.classList.toggle('off',!s.on);draw()};$('leg').appendChild(b)});draw();
+$('ch').onpointermove=function(e){var r=this.getBoundingClientRect(),i=Math.max(0,Math.min(9,Math.round(((e.clientX-r.left)/r.width*W-L)/(W-L-R)*9))),t=$('tip');t.innerHTML='<b>'+M[i]+' 2026</b><br>'+(i>6?'bez merania':S.filter(function(s){return s.on}).map(function(s){return s.n+': '+f(s.d[i])}).join('<br>'));t.style.display='block';t.style.left=(i>5?14:r.width*X(i)/W+24)+'px'};
+$('ch').onpointerleave=function(){$('tip').style.display='none'};
+$('theme').onclick=function(){var d=document.documentElement,k=d.dataset.theme=='dark';d.dataset.theme=k?'light':'dark';this.textContent=k?'Tmavý režim':'Svetlý režim'};
+$('print').onclick=function(){print()};
+})();
+</script></body></html>
