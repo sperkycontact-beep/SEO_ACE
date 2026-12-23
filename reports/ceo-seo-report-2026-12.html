@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEO SEO report: december 2026, 1 strana</title>
+<meta name="claude:search" content="Jednostranový mesačný SEO report pre CEO sperky-eshop.sk za 28 dní do 20. 12. 2026. Zhrnutie, KPI tabuľka so semaformi, konkurencia, prepínateľný graf trendu a trhov, víťazi a porazení, hotová práca a akčný plán. Monthly executive SEO one-pager, tlač na A4.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e9eff0);--mut:light-dark(#566167,#a3b1b5);--line:light-dark(#d5dcde,#2a373b);--acc:light-dark(#0b5d63,#4fb9c0);--soft:light-dark(#b5cfd1,#2b5257);--band:light-dark(#0b5d63,#0a3f44);--tint:light-dark(#eef5f5,#142226);--up:light-dark(#0b7443,#5bcf95);--dn:light-dark(#b3321f,#ff8d79)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}
+.w{max-width:1160px;margin:0 auto;padding:0 18px}
+header{background:var(--band);color:#fff;padding:22px 0 20px}
+h1{font:400 clamp(26px,3.6vw,40px)/1.08 "Libre Caslon Text",Georgia,serif;margin:0 0 8px;text-wrap:balance}
+header p{margin:0;color:#cfe3e4;font-size:14px}
+header ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:7px;font-size:16px}header li{display:grid;grid-template-columns:26px 1fr}
+h2{font:400 21px/1.15 "Libre Caslon Text",Georgia,serif;margin:0 0 8px}
+h3{font-size:14px;margin:10px 0 4px}
+main{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:26px 34px;}main.w{padding-top:26px;padding-bottom:24px}
+#kpi td:not(:first-child),#comp td{white-space:nowrap}#kpi td.na{white-space:normal}
+.full{grid-column:1/-1}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:6px 7px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:13px}th:first-child,td:first-child{text-align:left}td:last-child,th:last-child{text-align:center}
+#comp td:last-child,#comp th:last-child,#plan td,#plan th{text-align:left}
+.na{color:var(--mut);text-align:left!important}.up{color:var(--up)}.dn{color:var(--dn)}
+tr.me td{background:var(--tint);font-weight:650}
+p{margin:0 0 6px}.note{color:var(--mut);font-size:13px;margin:7px 0 0}.say{margin:9px 0 0;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+button{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:8px 13px;min-height:44px;cursor:pointer}
+button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#chart{display:flex;gap:4px;height:215px;align-items:stretch;border-bottom:1px solid var(--line)}
+.b{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative;cursor:default}
+.b i{display:block;width:100%;max-width:46px;background:var(--soft);border-radius:4px 4px 0 0}.b.hi i{background:var(--acc)}.b:hover i,.b:focus i{filter:brightness(.88)}
+.b span{font-size:13px;font-weight:600;white-space:nowrap}
+#lab{display:flex;gap:4px;font-size:13px;color:var(--mut)}#lab span{flex:1;text-align:center;padding-top:4px;line-height:1.2}
+#tip{min-height:21px;font-size:14px;margin:7px 0}
+.wl{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}.wl p{padding:6px 0;border-bottom:1px solid var(--line);margin:0}.wl b:first-child{margin-right:4px}
+.done{list-style:none;margin:0;padding:0}.done li{padding:4px 0 4px 22px;position:relative}.done li::before{content:"✓";position:absolute;left:0;color:var(--up);font-weight:700}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details li{margin:4px 0}
+footer{color:var(--mut);font-size:13px;padding-bottom:30px}
+@media(max-width:800px){main,.wl{grid-template-columns:minmax(0,1fr)}.b.few span{display:none}.b.few.hi span{display:block}table{font-size:13px}th,td{padding:6px 4px}#lab{font-size:13px}#lab .few{visibility:hidden}#lab .few.hi{visibility:visible;white-space:nowrap;}#lab .few.hi{display:flex;justify-content:center}#lab .few.hi:last-child,.b.few.hi:last-child{justify-content:flex-end}.b.few.hi:last-child{align-items:flex-end}#kpi th,#kpi td,#comp th,#comp td{padding:6px 3px;font-size:13px}}
+@page{size:A4 portrait;margin:8mm}
+@media print{:root{color-scheme:light!important}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{font-size:10.2px;line-height:1.36}.w{max-width:none;padding:0 8px}header{padding:9px 0 8px}h1{font-size:23px;margin-bottom:3px}header p{font-size:9.6px}header ul{font-size:10.6px}header ul{margin-top:6px;gap:2px}header li{grid-template-columns:16px 1fr}
+main{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:11px 18px}main.w{padding-top:14px;padding-bottom:8px}h2{font-size:15px;margin-bottom:4px}h3{font-size:10.4px;margin:3px 0 1px}table{font-size:9.8px}th{font-size:9px}th,td{padding:3px 3px}.note,footer{font-size:8.6px;margin-top:3px;padding:0 8px}.note{padding:0}.say{margin-top:4px}
+.seg,#tip,details{display:none}small{display:inline;margin-left:3px}#kpi br{display:none}#chart{height:88px}.b span,#lab{font-size:9px}.wl{grid-template-columns:1fr 1fr;gap:0 16px}.wl p{padding:2.5px 0}.done li{padding:1.5px 0 1.5px 13px}p{margin-bottom:3px}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Libre+Caslon+Text&display=swap">
+</head><body>
+<header><div class="w">
+<h1>Google nám priviedol o 78 % viac návštev ako pred mesiacom, stále však o 20 % menej ako vlani</h1>
+<p>SEO report pre CEO, sperky-eshop.sk. Obdobie 23. 11. – 20. 12. 2026 (28 dní), porovnané s predchádzajúcimi 28 dňami (MoM) a s rovnakým obdobím vlani (YoY).</p>
+<ul>
+<li><span>✅</span><span><b>Rastieme.</b> 5 963 návštev oproti 3 342 pred mesiacom. Posledný týždeň bol 12 % nad vlaňajškom, prvýkrát v tomto období.</span></li>
+<li><span>⚠️</span><span><b>Konkurenciu zatiaľ neporážame.</b> Podľa posledných dát z 31. 8. mala Sofia 3,8× a iZlato 3,1× väčšiu viditeľnosť. Decembrové dáta chýbajú.</span></li>
+<li><span>❔</span><span><b>Či SEO zarába, tento mesiac nevieme potvrdiť.</b> Tržby ani objednávky nie sú k reportu pripojené.</span></li>
+</ul></div></header>
+<main class="w">
+<section><h2>Kľúčové ukazovatele</h2>
+<table id="kpi"><thead><tr><th>Ukazovateľ</th><th>Teraz</th><th>MoM</th><th>YoY</th><th>Stav</th></tr></thead><tbody>
+<tr><td>Tržby z Google</td><td class="na" colspan="3">Dáta nedostupné tento mesiac.</td><td>⚪</td></tr>
+<tr><td>Návštevy z Google (kliky)*</td><td><b>5 963</b></td><td class="up">+78 %</td><td class="dn">−20 %</td><td>🟢</td></tr>
+<tr><td>Objednávky</td><td class="na" colspan="3">Dáta nedostupné tento mesiac.</td><td>⚪</td></tr>
+<tr><td>Konverzný pomer</td><td class="na" colspan="3">Dáta nedostupné tento mesiac.</td><td>⚪</td></tr>
+<tr><td>Priemerná pozícia (nižšia je lepšia)</td><td><b>7,7</b></td><td class="up">8,3 → 7,7</td><td class="dn">7,3 → 7,7</td><td>🟢</td></tr>
+<tr><td>Viditeľnosť v Ahrefs</td><td class="na" colspan="3">Dáta nedostupné tento mesiac.</td><td>⚪</td></tr>
+<tr><td>Slová v Top 3</td><td><b>334</b></td><td class="up">+64 %<br><small>z 204</small></td><td>–</td><td>🟢</td></tr>
+<tr><td>Slová v Top 10</td><td><b>1 190</b></td><td class="up">+17 %<br><small>z 1 019</small></td><td>–</td><td>🟢</td></tr>
+</tbody></table>
+<p class="note">Stav podľa MoM: 🟢 rast, 🟡 stabilné, 🔴 pokles, ⚪ bez dát. „–“ = vlaňajší údaj v porovnateľnom rozsahu nie je. *Relácie z GA4 nie sú pripojené, uvádzame kliky z Google.</p>
+</section>
+<section><h2>Konkurencia</h2>
+<table id="comp"><thead><tr><th>Slovensko, 31. 8. 2026</th><th>Podiel viditeľnosti</th><th>Odhad návštev</th><th>Slová v Top 3</th><th>Pohyb za august</th></tr></thead><tbody>
+<tr><td>Sofia</td><td>13,4 %</td><td>22 921</td><td>325</td><td class="dn">−1,9 p. b.</td></tr>
+<tr><td>iZlato</td><td>10,9 %</td><td>18 569</td><td>301</td><td class="dn">−1,6 p. b.</td></tr>
+<tr><td>Olivie</td><td>3,8 %</td><td>6 495</td><td>90</td><td class="up">+0,9 p. b.</td></tr>
+<tr class="me"><td>My</td><td>3,5 %</td><td>5 959</td><td>99</td><td class="dn">−0,4 p. b.</td></tr>
+</tbody></table>
+<p class="note"><b>Pohyb za posledný mesiac: Dáta nedostupné tento mesiac.</b> Tabuľka je posledný známy stav, odhad Ahrefs zo 626 sledovaných slov.</p>
+<p class="say">V auguste sme strácali podiel na trhu, hoci Sofia a iZlato strácali tiež. Zaostávame, lebo majú trikrát viac slov v Top 3. Či ich teraz dobiehame, bez nových dát nevieme.</p>
+</section>
+<section class="full"><h2>Vývoj návštevnosti</h2>
+<div class="seg" id="seg" role="group" aria-label="Zobrazenie grafu"><button data-v="h" aria-pressed="true">Posledných 6 mesiacov</button><button data-v="y" aria-pressed="false">Od novembra 2025</button><button data-v="m" aria-pressed="false">Všetkých 7 trhov</button></div>
+<div id="chart"></div><div id="lab" aria-hidden="true"></div><p id="tip" role="status"></p>
+<p><b>Za mesiac</b> pribudlo 2 621 návštev. Vlani vianočná sezóna priniesla v tom istom čase +20 %, teraz +78 %, takže nejde len o sezónu. Časť rastu je však návrat z prepadu 3. – 11. 11. <b>Za 6 mesiacov</b> návštevy najprv klesli zo 4 195 v auguste na 3 342 v novembri, hoci dopyt vlani na jeseň neklesal. Rast sa zhoduje s vyššími pozíciami zlata, striebra a ocele; priamy vplyv jednotlivých SEO úprav z dát dokázať nevieme. <b>V januári čakajme pokles:</b> vlani po Vianociach ubudlo 36 % návštev.</p>
+</section>
+<section class="full"><h2>Víťazi a porazení</h2><div class="wl"><div><h3 class="up">▲ Víťazi</h3>
+<p><b>Striebro +142 %</b> 409 → 988 návštev, slová v Top 3: 4 → 26. Najväčší prírastok zo všetkých skupín.</p>
+<p><b>Zlato +113 %</b> 437 → 931 návštev, slová v Top 3: 7 → 13. Zlaté prstene 18 → 105 návštev.</p>
+<p><b>Chirurgická oceľ +80 %</b> 334 → 600 návštev. „Retiazka z chirurgickej ocele“ je v priemere na pozícii 1,6 (predtým 3,8).</p>
+<p class="note" style="border:0">Tieto tri skupiny spolu priniesli asi polovicu nových návštev.</p></div><div><h3 class="dn">▼ Porazení</h3>
+<p><b>Svadobné obrúčky −33 %</b> 18 → 12 návštev, sme až na druhej strane Google. „Zásnubný prsteň“ klesol 13,8 → 16,7. <b>Riziko:</b> premeškaná sezóna zásnub a Valentína. <b>Krok:</b> posilniť obsah začiatkom januára.</p>
+<p><b>Piercing do brady a pery −47 %</b> 19 → 10 návštev, „piercing do jazyka“ klesol 7,5 → 12,9. <b>Riziko:</b> slabne časť silnej kategórie, ktorá inak rastie (+39&nbsp;%). <b>Krok:</b> doplniť texty a odkazy.</p>
+<p><b>Darčeky ku krstu −75 %</b> 8 → 2 návštevy, pozícia 15,3 → 21,0. <b>Riziko:</b> nízke, malý objem. <b>Krok:</b> riešiť až po hlavných kategóriách.</p></div></div>
+</section>
+<section><h2>Dokončená práca</h2><ul class="done">
+<li>Lepšie texty vo vyhľadávaní pre zlaté prstene, náušnice, retiazky a náramky</li>
+<li>Zlaté retiazky rozdelené podľa cenových hladín</li>
+<li>Vianočné darčeky podľa kategórií a cien</li>
+<li>4 nové články: vianočný katalóg, cena zlata, ako nosiť prstene, prívesok a retiazky</li>
+<li>Článok o nosení prsteňov preložený do 7 jazykov</li>
+<li>Článok na Valentína pripravený vopred</li></ul>
+<p class="note">Úlohy označené v Asane ako dokončené od 23. 11. do 22. 12. 2026.</p></section>
+<section><h2>Plán na budúci mesiac</h2>
+<table id="plan"><thead><tr><th>Krok</th><th>Očakávaný prínos</th><th>Priorita</th></tr></thead><tbody>
+<tr><td>Odstrániť z Google kópie nášho webu (vrátane testovacej)</td><td>Hlavné kategórie prestanú súperiť samy so sebou</td><td><b>Vysoká</b></td></tr>
+<tr><td>Posilniť zásnubné a svadobné kategórie</td><td>Tržby zo zásnub a Valentína</td><td><b>Vysoká</b></td></tr>
+<tr><td>Dostať zlaté náušnice vyššie na prvú stranu</td><td>Viac návštev z 8 229 zobrazení, dnes klikne 1 %</td><td><b>Vysoká</b></td></tr>
+<tr><td>Pripojiť tržby a obnoviť Ahrefs</td><td>Odpoveď, či SEO zarába a či dobiehame Sofiu</td><td><b>Vysoká</b></td></tr>
+<tr><td>Prepnúť vianočné texty na výpredaj</td><td>Zmierniť januárový pokles</td><td>Stredná</td></tr>
+</tbody></table></section>
+</main>
+<div class="w"><details><summary>Zdroje a obmedzenia</summary><ul>
+<li>Návštevy, pozície a skupiny: Google Search Console, celý web sperky-eshop.sk, prevzaté z interného „SEO report · 22. 12. 2026“. V tomto behu neboli stiahnuté nanovo.</li>
+<li>YoY návštev: 23. 11. – 20. 12. 2025 (7 444 klikov). Graf používa celé týždne, preto má vlaňajší stĺpec 7 368.</li>
+<li>Slová v Top 3 a Top 10: porovnávacia tabuľka s 1 493 dopytmi, nie všetky slová webu. Júlový report používal iný rozsah, čísla sa nedajú porovnať.</li>
+<li>Top 3 pri striebre a zlate: súčet 16 sledovaných skupín slov.</li>
+<li>Konkurencia: Ahrefs Rank Tracker, 1. 8. → 31. 8. 2026, prevzaté z „Aura SEO Radar“. Ahrefs je teraz na bezplatnom pláne bez prístupu k novším dátam.</li>
+<li>Chýba: GA4 (relácie, objednávky, konverzie), tržby, Merchant Center.</li></ul></details></div>
+<footer class="w">Vygenerované automaticky 23. 12. 2026. Zdroje: Google Search Console (do 20. 12.), Ahrefs (31. 8.), Asana (22. 12.).</footer>
+<script>{
+const $=i=>document.getElementById(i),n=x=>x.toLocaleString('sk-SK'),pc=(a,b)=>{const v=Math.round((a/b-1)*100);return(v>0?'+':v<0?'−':'')+Math.abs(v)+' %'};
+const P=[['23. 11. 25',6123],['21. 12. 25',7368],['18. 1.',4704],['15. 2.',4760],['15. 3.',3823],['12. 4.',3663],['10. 5.',3761],['7. 6.',4105],['5. 7.',4041],['2. 8.',4116],['30. 8.',4195],['27. 9.',3723],['25. 10.',3552],['22. 11.',3342],['20. 12.',5963]];
+const M=[['HU',12046,60.5,-16],['RO',7012,32.5,-30],['SK',5963,78.4,-20],['HR',4461,38.9,-21],['CZ',3286,70.9,-21],['BG',2546,23.7,-56],['SI',2515,34.9,-27]];
+const s=v=>(v>0?'+':'−')+Math.abs(Math.round(v))+' %';
+function draw(v){
+  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+  const all=v==='y',D=v==='m'?M.map(m=>({l:m[0],v:m[1],h:m[0]==='SK',t:`${m[0]}: ${n(m[1])} návštev, MoM ${s(m[2])}, YoY ${s(m[3])}`})):P.map((p,i)=>({l:p[0],v:p[1],h:i===14||(all&&i===1),t:`28 dní do ${p[0]}${i<2?'':' 2026'}: ${n(p[1])} návštev`.replace(/(\d) 25/,'$1 2025').replace('. 25:','. 2025:')+(i?`, oproti predchádzajúcim 28 dňom ${pc(p[1],P[i-1][1])}`:'')})).slice(all?0:-7);
+  const mx=Math.max(...D.map(d=>d.v)),c=d=>(all?'few ':'')+(d.h?'hi':'');
+  $('chart').innerHTML=D.map(d=>`<div class="b ${c(d)}" tabindex="0" aria-label="${d.t}"><span>${n(d.v)}</span><i style="height:${d.v/mx*86}%"></i></div>`).join('');
+  $('lab').innerHTML=D.map(d=>`<span class="${c(d)}">${v==='m'?d.l:(all?'':'do ')+d.l}</span>`).join('');
+  const base=v==='m'?'Spolu 37 829 návštev, +50 % MoM. Rastie všetkých 7 trhov, medziročne sú však všetky v mínuse (−16 až −56 %).':'Návštevy z Google za 28 dní, označené dátumom konca obdobia. Ukážte na stĺpec pre detail.';
+  $('tip').textContent=base;
+  [...$('chart').children].forEach((e,i)=>{e.onmouseenter=e.onfocus=e.onclick=()=>$('tip').textContent=D[i].t;e.onmouseleave=e.onblur=()=>$('tip').textContent=base});
+}
+$('seg').onclick=e=>{const b=e.target.closest('button');if(b)draw(b.dataset.v)};
+addEventListener('beforeprint',()=>draw('h'));draw('h');
+}</script></body></html>
